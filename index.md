@@ -3,7 +3,4 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: home
-sitemap:
-  priority: 1.0
-  changefreq: weekly
 ---

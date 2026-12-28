@@ -65,11 +65,6 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
-leancloud:
-  enable: false
-  app_id: cBvKNy2xMfuYj59WhjtxL7Pb-MdYXbMMI
-  app_key: 8R8pzlSIqnHQz26pgL45Gg7H
-
 setting:
   date_format: "%b %-d, %Y"
 

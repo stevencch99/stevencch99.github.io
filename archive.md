@@ -6,6 +6,9 @@ title: "Archive"
 crawlertitle: "All articles"
 summary: ""
 active: archive
+sitemap:
+  priority: 1.0
+  changefreq: weekly
 ---
 {% capture tags %}
   {% for tag in site.tags %}

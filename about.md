@@ -9,6 +9,9 @@ summary: >
  &quot;Life's like a movie, write your own ending.&quot;&#13;
   -  Jim Henson
 active: about
+sitemap:
+  priority: 1.0
+  changefreq: weekly
 ---
 # 張誠華 Steven Chang
 ---

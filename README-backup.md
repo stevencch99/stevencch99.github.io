@@ -1,3 +1,6 @@
+---
+sitemap: false
+---
 ## Voyager
 
 Just another jekyll theme. Demo: <http://redvi.github.io/voyager>

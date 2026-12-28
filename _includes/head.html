@@ -3,9 +3,6 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <meta name="description" content="{% if page.description %}{{ page.description | truncate: 160 }}{% else %}{{ site.description | truncate: 160}}{% endif %}">
-
-  <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}">
   <link rel="shortcut icon" href="{{ 'assets/images/favicon.ico' | relative_url }}" type="image/x-icon">
 
@@ -13,12 +10,6 @@
   <script src="https://kit.fontawesome.com/407285a06c.js" crossorigin="anonymous"></script>
 
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
-
-  <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="{{ page.title }}">
-  <meta property="og:description" content="{{ page.summary }}">
-  <meta property="og:site_name" content="{{ site.title }}">
 
   <!-- <meta name="twitter:card" content="summary">
   <meta name="twitter:url" content="{{ page.url | absolute_url }}">

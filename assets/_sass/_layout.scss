@@ -401,13 +401,20 @@ code.language-plaintext {
 * Footer
 * ========================================================================== */
 .blog-footer {
-  height: 4em;
+  min-height: 4em;
   margin: 5em auto 0;
   font-size: 70%;
   border-top: 1px solid #ddd;
   text-transform: uppercase;
   text-align: center;
   line-height: 1.5em;
+
+  .back-to-top {
+    display: inline-block;
+    margin-top: 1em;
+    padding: .5em 1em;
+    border: 1px solid currentColor;
+  }
 }
 
 /*
